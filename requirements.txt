@@ -1,0 +1,11 @@
+flask
+ultralytics
+opencv-python
+numpy
+python-dotenv
+pymongo
+easyocr
+huggingface-hub
+Pillow
+imageio-ffmpeg
+pytest
